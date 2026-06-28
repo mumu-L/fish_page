@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鱼类品种展示 · 水产种质资源平台</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ===== 顶部导航 ===== -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <span class="logo-icon">🐟</span>
+                <span class="logo-text">鱼类品种展示</span>
+            </a>
+            <nav class="nav">
+                <a href="#hero" class="nav-link active">首页</a>
+                <a href="#species" class="nav-link">品种展示</a>
+                <a href="#about" class="nav-link">关于我们</a>
+                <a href="#footer" class="nav-link">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Hero/Banner ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">鱼类种质资源展示</h1>
+            <p class="hero-subtitle">收集 · 保护 · 研究 · 共享 —— 推动水产种业创新发展</p>
+        </div>
+    </section>
+
+    <!-- ===== 品种展示 ===== -->
+    <section class="species" id="species">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">品种展示</h2>
+                <p class="section-desc">汇集优质鱼类种质资源，点击卡片查看详情</p>
+            </div>
+            <div class="filter-bar" id="filterBar">
+                <!-- JS 动态渲染分类按钮 -->
+            </div>
+            <div class="species-grid" id="speciesGrid">
+                <!-- JS 动态渲染 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 关于 ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">关于平台</h2>
+                <p class="section-desc">致力于鱼类种质资源的收集、保存、评价与共享</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>本平台汇集了多种优质鱼类品种资源，涵盖经济鱼类、观赏鱼类及珍稀濒危鱼类。通过系统化的收集与展示，为水产科研、教学及产业推广提供数据支持。</p>
+                    <p>平台以"收集·保护·研究·共享"为宗旨，推动水产种业创新发展，助力蓝色粮仓建设。</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">11</span>
+                        <span class="stat-label">收录品种</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">品种分类</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">科研合作</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 页脚 ===== -->
+    <footer class="footer" id="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4>鱼类品种展示平台</h4>
+                <p>收集 · 保护 · 研究 · 共享</p>
+            </div>
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <p>地址：湖南省长沙市麓山路36号</p>
+                <p>电话：0731-88888888</p>
+                <p>邮箱：fish@example.edu.cn</p>
+            </div>
+            <div class="footer-col">
+                <h4>友情链接</h4>
+                <p><a href="https://ldbff.hunnu.edu.cn/" target="_blank">岳麓山实验室水产品种创制中心</a></p>
+                <p><a href="http://ftgr.hhvtc.com.cn/" target="_blank">湖南省果树种质资源共享服务平台</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 鱼类品种展示平台 版权所有 | 湘ICP备XXXXXXXX号</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Modal 弹窗 ===== -->
+    <div class="modal" id="speciesModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- JS 动态渲染 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
